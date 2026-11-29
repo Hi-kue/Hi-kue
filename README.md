@@ -2,7 +2,7 @@
 [![CodePen Badge](https://img.shields.io/badge/CodePen-Profile-informational?style=flat&logo=codepen&logoColor=white&color=0D76A8)](https://codepen.io/Hi-kue)
 
 <h1 align="center">Hi 👋, I'm Bilal Khan</h1>
-<h3 align="center">A [ Insert Plain, Boring, and Copypaste Subtitle Here. ]</h3>
+<h3 align="center">AI & Fullstack Engineer | Homelabber </h3>
 <h4 align="center">
  ┃
   <a href="#about-me">About Me</a> ·

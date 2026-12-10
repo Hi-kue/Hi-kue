@@ -2,13 +2,13 @@
 [![CodePen Badge](https://img.shields.io/badge/CodePen-Profile-informational?style=flat&logo=codepen&logoColor=white&color=0D76A8)](https://codepen.io/Hi-kue)
 
 <h1 align="center">Hi 👋, I'm Bilal Khan</h1>
-<h3 align="center">AI & Fullstack Engineer | Homelabber </h3>
+<h3 align="center">AI & Fullstack Engineer | Homelabber | Perpetual Learner </h3>
 <h4 align="center">
  ┃
-  <a href="#about-me">About Me</a> ·
-  <a href="#short-bio">Short Bio</a> ·
-  <a href="#languages--tools">Languages & Tools</a> ·
-  <a href="#connect-with-me">Connect</a> ·
+  <a href="#about-me">About Me</a>┃
+  <a href="#short-bio">Short Bio</a>┃
+  <a href="#languages--tools">Languages & Tools</a>┃
+  <a href="#connect-with-me">Connect</a> ┃
   <a href="#buy-me-a-coffee">Buy Me A Coffee</a>
  ┃
 </h4>
@@ -18,31 +18,28 @@
 
 I'm a Software Engineer and perpetual builder thats looking to build 
 connections and projects that exist within their own mini-ecosystems.
-Whether it'
+Whether it's building edtech products for students and perpetual learners,
+or building devtools, social tools to help developers promote themselves
+and make the devx experience better. Checkout my recent works at:
 
-I'm a Software Engineer that is always looking to build connections and
-build projects in their own mini-ecosystems. Whether I'm working on a 
-simple service, or working on my next startup within an ecosystem I
-always tend to build a project 
-
-that crafts systems and builds
-
-
-
-I'm a Software Engineer that crafts systems and builds connections with
-the work I do into ecosystems. Whether I'm working on **agentic architecture**
-at [Agora Edu](https://github.com/AgoraEDU) or building architecture and ecosystems
-at [Hikarian Forge](https://github.com/hikarian-forge).
+- [Agora Edu](https://github.com/AgoraEDU) - Making edtech products to help students like myself!
+- [BitKat Interactive](https://github.com/BitKat-Interactive) - A place for me to work on devtools, SaaS, and games!
 
 I feel the most at home when I am building something, moving towards something,
-thinking of ideas that will force me to become a better developer. Heck, Hikarian
-Forge is being built for that exact purpose!
+thinking of ideas that will force me to become a better developer. Heck, BitKat
+is being built for that exact purpose! As a Software Engineer, I tend to think about
+code, logic, and how to approach a problem a bit too much. *Sounds pretty generic right?*
+Well it's true. I hate being defined by absolutes, so instead I prefer to be someone
+who is always `learning`, always `growing`, and seeking opportunities wherever they
+might be. As a human being, my focus is to be the best version of myself for my career
+and for those around me.
 
-- 📤 I'm currently working on **[BitKat Interactive](https://github.com/BitKat-Interactive)**
-- 📥 I’m currently learning **Go, C#** and primarily focused in **Software Engineering**
-- 📝 Ask me about **Python, Tanstack** and **AI/Agentic Architecture**
+- 📤 I'm making devtools, SaaS, games, and more @ **[BitKat Interactive](https://github.com/BitKat-Interactive)**
+- 📤 I'm making edtech @ **[AgoraEdu](https://github.com/AgoraEDU)**
+- 📥 I’m learning **Go, C#** and primarily focused in **Software Engineering**
+- 📝 Ask me about **Python, Lua, Tanstack** and **AI/Agentic Architecture**
 - 📬 Reach me at:
-  - [LinkedIn](https://www.linkedin.com/in/hikue/) · [CodePen](https://codepen.io/Hi-kue) · [Gmail](mailto:hikue.primary@gmail.com)
+  - [LinkedIn](https://www.linkedin.com/in/hikue/) ┃ [Gmail](mailto:hikue.primary@gmail.com)
 
 <!--- About Me (Linux-Style) --->
 ## Short Bio
@@ -67,8 +64,8 @@ Language.Real: English, Urdu
 Focus:
 ---
 Focus.Role: Software Engineer
-Focus.Languages.Core: Python, C#, Go
-Focus.Languages.Other : Rust?, Lua?, Java?
+Focus.Languages.Core: Python, Java, Go, Lua
+Focus.Languages.Other : Rust?, C#?, Zig?
 Focus.Tools.Frameworks: Tanstack, React, Spring & Spring Boot, FastAPI
 Focus.Tools.Database: PostGreSQL, Oracle, SQLite
 Focus.Tools.DevOps: Jenkins, Docker, Github Actions, Kubernetes, Ansible, JFrog
@@ -92,13 +89,6 @@ Hobbies.Extra: Reading, Bodybuilding, Farming
   || |-_\__   /
  ((_/`(____,-'
 ```
-
-I am a Software Engineer, who tends to think about code a bit too much.
-*Sounds pretty generic right?* Well it's true. I hate being defined by
-absolutes, so instead I prefer to be someone who is always `learning`,
-always `growing`, and seeking opportunities wherever they might be. As
-a human being, my focus is to be the best version of myself for my career
-and for those around me.
 
 ## Languages & Tools
 

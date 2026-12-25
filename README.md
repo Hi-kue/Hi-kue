@@ -34,8 +34,8 @@ and for those around me.
 
 - 📤 I'm making devtools, SaaS, games, and more @ **[BitKat Interactive](https://github.com/BitKat-Interactive)**
 - 📤 I'm making edtech @ **[AgoraEdu](https://github.com/AgoraEDU)**
-- 📥 I’m learning **Go, C#** and primarily focused in **Software Engineering**
-- 📝 Ask me about **Python, Lua, Tanstack** and **AI/Agentic Architecture**
+- 📥 I’m learning **Go, C** and primarily focused in **Software Engineering**
+- 📝 Ask me about **Python, Lua, Java, Tanstack** and **AI/Agentic Architecture**
 - 📬 Reach me at:
   - [LinkedIn](https://www.linkedin.com/in/hikue/) ┃ [Gmail](mailto:hikue.primary@gmail.com)
 

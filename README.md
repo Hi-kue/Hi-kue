@@ -3,14 +3,12 @@
 
 <h1 align="center">Hi 👋, I'm Bilal Khan</h1>
 <h3 align="center">AI & Fullstack Engineer | Homelabber | Perpetual Learner </h3>
-<h4 align="center">
- ┃
-  <a href="#about-me">About Me</a>┃
-  <a href="#short-bio">Short Bio</a>┃
-  <a href="#languages--tools">Languages & Tools</a>┃
+<h4 align="center"> ┃
+  <a href="#about-me">About Me</a> ┃
+  <a href="#short-bio">Short Bio</a> ┃
+  <a href="#languages--tools">Languages & Tools</a> ┃
   <a href="#connect-with-me">Connect</a> ┃
-  <a href="#buy-me-a-coffee">Buy Me A Coffee</a>
- ┃
+  <a href="#buy-me-a-coffee">Buy Me A Coffee</a> ┃
 </h4>
 <br>
 
